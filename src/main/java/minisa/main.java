@@ -1,4 +1,4 @@
-package minisa.ast;
+package minisa;
 
 public class main {
 
